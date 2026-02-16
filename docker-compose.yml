@@ -1,0 +1,23 @@
+services:
+  opa:
+    image: openpolicyagent/opa:latest
+    command:
+      - "run"
+      - "--server"
+      - "--addr=0.0.0.0:8181"
+      - "--watch"
+      - "/policies/policy.rego"
+      - "/policies/data.json"
+    volumes:
+      - ./policies:/policies:ro
+    ports:
+      - "8181:8181"
+
+  docs-api:
+    build: ./docs-api
+    environment:
+      - OPA_BASE_URL=http://opa:8181
+    ports:
+      - "8000:8000"
+    depends_on:
+      - opa

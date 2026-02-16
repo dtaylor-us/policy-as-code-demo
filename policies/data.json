@@ -1,0 +1,22 @@
+{
+    "docs": {
+        "doc-1": {
+            "id": "doc-1",
+            "title": "Grid Study Notes",
+            "ownerId": "u-alice",
+            "department": "Planning"
+        },
+        "doc-2": {
+            "id": "doc-2",
+            "title": "Architecture Standards Draft",
+            "ownerId": "u-bob",
+            "department": "Architecture"
+        },
+        "doc-3": {
+            "id": "doc-3",
+            "title": "Ops Runbook",
+            "ownerId": "u-alice",
+            "department": "Operations"
+        }
+    }
+}
